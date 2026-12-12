@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+ <queries><package android:name="com.v2ray.ang"/><package android:name="com.happproxy"/><package android:name="llc.itdev.incy"/></queries>
+ <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="LarpTok" android:icon="@drawable/larptok" android:theme="@android:style/Theme.Material.NoActionBar">
+ <activity android:name=".Main" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+ <activity-alias android:name=".Larp" android:targetActivity=".Main" android:icon="@drawable/larptok" android:exported="true">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+ </activity-alias>
+ <activity-alias android:name=".Note" android:enabled="false" android:targetActivity=".Main" android:icon="@drawable/tiktok" android:exported="true">
+ <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+ </activity-alias>
+ </application>
+</manifest>
